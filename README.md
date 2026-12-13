@@ -1,5 +1,9 @@
 # QP-01 • Photonic noise
 
+[Quantum lab](https://github.com/alvarovillalbaa/quantum) · [Study results](https://github.com/alvarovillalbaa/quantum/blob/main/docs/synthesis/findings.md)
+
+The [experiment search](https://github.com/alvarovillalbaa/quantum-experiment-discovery) and [adaptive controller](https://github.com/alvarovillalbaa/adaptive-quantum-control) study this noise model.
+
 **Hypothesis.** A lagged polarization measurement can separate two channels with
 identical single-photon statistics. The channel memory here is classical.
 [Virzì et al.](https://arxiv.org/abs/2103.03698) motivate correlation-sensitive
@@ -15,7 +19,7 @@ the adjacent expectation is 0.4. Independent signs give zero.
 `noise.run(seed)` simulates 8,192 independent trajectory blocks per cell, two
 lags and two persistence values, with ideal detection. A separate photon
 checks the H/V marginal. The analytic expectation covers the stationary
-telegraph model. [QP-03](../adaptive-quantum-control/README.md) also uses two
+telegraph model. [QP-03](https://github.com/alvarovillalbaa/adaptive-quantum-control) also uses two
 stress families. In `renewal`, the sign is redrawn independently every eight
 slots with uniform random phase. Its lag correlation is `max(0, 1 − k/8)`.
 In `variable`, the flip rule changes to persistence ρ/2 at the midpoint.
